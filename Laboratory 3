@@ -1,0 +1,44 @@
+# Part 1: Creating a Simple Function
+def show_basic_info():
+    print("--- Profile Summary ---")
+    print("Name: Dianne Leslie Arnaiz Pagsuguiron")
+    print("Course: BS Computer Science")
+    print("Year: 2nd Year ")
+
+# Part 2: Function with Parameters
+def register_student(name, age, city, hobby, goal):
+    print("--- Detailed Registration ---")
+    print(f"Name: {name} | Age: {age} | Location: {city}")
+    print(f"Hobby: {hobby} | Career Goal: {goal}\n")
+
+# Part 3: Function with Return Value
+def multiply_values(a, b):
+    return a * b
+
+# Part 4: Function with User Input
+def calculate_average():
+    print("--- Average Computation ---")
+    n1 = float(input("Enter first number: "))
+    n2 = float(input("Enter second number: "))
+    n3 = float(input("Enter third number: "))
+    result = (n1 + n2 + n3) / 3
+    print(f"The computed average is: {result:.2f}\n")
+
+# Part 5: Mini Project - Calculator
+def add(x, y): return x + y
+def subtract(x, y): return x - y
+def divide(x, y): return x / y if y != 0 else "Error: Division by zero"
+
+# --- Execution ---
+show_basic_info()
+register_student("Dianne Leslie Arnaiz Pagsuguiron", 19, "Poblacion, Tibiao, Antique", "Playing Volleyball", "Psychaitrist")
+
+# Demonstrating Part 3
+product = multiply_values(12, 5)
+print(f"Arithmetic Return Result: {product}\n")
+
+calculate_average()
+
+# Demonstrating Part 5
+print(f"Calculator Addition: {add(10, 5)}")
+print(f"Calculator Subtraction: {subtract(10,5)}")
